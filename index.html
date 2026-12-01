@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dev Performance Analyzer</title>
+<style>
+body {
+  background: #101820;
+  color: #eee;
+  font-family: Arial;
+  text-align: center;
+  padding: 100px 20px;
+}
+button {
+  background: #2878d0;
+  color: white;
+  padding: 16px 30px;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+<h1>⚡ Dev Performance Analyzer</h1>
+<p>Check your development environment.</p>
+<button onclick="startTest()">Start performance test</button>
+<p id="status"></p>
+
+<script>
+function startTest() {
+  document.getElementById("status").innerText =
+    "Running diagnostics...";
+
+  setTimeout(() => {
+    document.getElementById("status").innerText =
+      "Analysis complete. Unexpected result!";
+    window.open(
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "_blank"
+    );
+  }, 2000);
+}
+</script>
+</body>
+</html>
